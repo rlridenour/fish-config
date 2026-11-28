@@ -68,3 +68,10 @@ zoxide init fish | source
 abbr --add cfg '~/.config/'
 abbr --add gitlast 'git show -s --format=%s'
 export PATH="$HOME/.local/bin:$PATH"
+
+# Add Rex
+
+# ~/.config/fish/config.fish
+if set -q REX_BIN_DIR
+    fish_add_path --path --prepend --move $REX_BIN_DIR
+end
